@@ -2,7 +2,7 @@ Welcome to the Seal-Account-Manager wiki!
 
 This is the only official page for downloading Seal Account Manager any other sources may be a virus. 
 
-This is an app that combines sections of: Bloxstrap, Voidstrap, Fishstrap, Roblox Account Manager, Fleasion, and features that are not in any of the launchers. Huge credits to all those programs and launchers this program would not be possible without their knowledge and releases.
+This is an open source app that combines sections of: Bloxstrap, Voidstrap, Fishstrap, Roblox Account Manager, Fleasion, and features that are not in any of the launchers. Huge credits to all those programs and launchers this program would not be possible without their knowledge and releases.
 
 I also want to give a huge shoutout to all my alpha testers as we are now moving into beta testing. They all helped me tremendously and helped massively in refining Seal Account Manager.
 
