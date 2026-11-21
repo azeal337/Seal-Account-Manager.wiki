@@ -6,6 +6,8 @@ This is an open source app that combines sections of: Bloxstrap, Voidstrap, Fish
 
 I also want to give a huge shoutout to all my alpha testers as we are now moving into beta testing. They all helped me tremendously and helped massively in refining Seal Account Manager.
 
+The following list includes alpha testers who contributed the most in the process of making Seal Account Manager, thank you everyone who helped or contribute in the alpha testing phase and especially to these six people:
+
 Notable Alpha Testers:
 1. za.toaster (Toaster)
 2. deathday_ (9Shiven)
